@@ -1,0 +1,5 @@
+{
+  "name": "Smart Meeting Scheduler",
+  "description": "Parse email content using Gemini AI to automatically generate Google Calendar invites with timezone support and history tracking.",
+  "requestFramePermissions": []
+}
